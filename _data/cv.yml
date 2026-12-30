@@ -24,6 +24,7 @@ cv:
         end_date: present
         highlights:
           - "Topic: Behaviour and design of steel-concrete structures for molten salt energy storage vessels"
+          - "Supervisor: Prof. Tai Thai, Steel and Composite Structures Research Group"
 
       - institution: Chulalongkorn University, Thailand
         area: Structural Engineering
@@ -104,6 +105,16 @@ cv:
         journal: "Composite Structures, vol. 395, 120769"
         publisher: "Composite Structures, vol. 395, 120769"
         date: "2026-09"
+      - title: "Differential Evolution-based optimization of reinforced concrete column sections for overall structural stability compliance with Vietnamese standards using ETABS API (in Vietnamese)"
+        authors:
+          - "Van-Loi Pham"
+          - "Thai-Hoan Pham"
+          - "**Dai-Nhan Le**"
+        doi: 10.31814/stce.huce2026-20(3V)-14
+        url: https://doi.org/10.31814/stce.huce2026-20(3V)-14
+        journal: "Tạp chí Khoa học Công nghệ Xây dựng (TCKHCNXD) - ĐHXDHN, vol. 20, no. 3V, pp. 162–176"
+        publisher: "Tạp chí Khoa học Công nghệ Xây dựng (TCKHCNXD) - ĐHXDHN, vol. 20, no. 3V, pp. 162–176"
+        date: "2026-08"
       - title: "Applications of Physics-Informed Neural Networks for Static Analysis of Plates"
         authors:
           - "Nguyen Pham Dinh"
@@ -271,6 +282,18 @@ cv:
         journal: "Structures, vol. 53, pp. 119–131"
         publisher: "Structures, vol. 53, pp. 119–131"
         date: "2023-07"
+      - title: "Prediction of local damage of fiber reinforced concrete under impact loading using machine learning algorithms (in Vietnamese)"
+        authors:
+          - "**Dai-Nhan Le**"
+          - "Duc-Kien Thai"
+          - "Quoc Hoan Doan"
+          - "Dang-Nguyen Nguyen"
+          - "Thai-Hoan Pham"
+        doi: 10.31814/stce.huce(nuce)2022-16(2V)-03
+        url: https://doi.org/10.31814/stce.huce(nuce)2022-16(2V)-03
+        journal: "Tạp chí Khoa học Công nghệ Xây dựng (TCKHCNXD) - ĐHXDHN, vol. 16, no. 2V, pp. 30–43"
+        publisher: "Tạp chí Khoa học Công nghệ Xây dựng (TCKHCNXD) - ĐHXDHN, vol. 16, no. 2V, pp. 30–43"
+        date: "2022-05"
 
     Technical Skills:
       - label: Programming

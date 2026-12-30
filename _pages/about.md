@@ -9,6 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   more_info: >
+    <p>Steel and Composite Structures Research Group</p>
     <p>University of Melbourne</p>
     <p>Melbourne, Australia</p>
 
@@ -22,7 +23,7 @@ latest_posts:
   enabled: false # set to true once there are posts in _posts/
 ---
 
-I am a PhD student in Civil Engineering at the University of Melbourne. My doctoral research looks at the behaviour and design of steel-concrete structures for molten salt energy storage vessels.
+I am a PhD student in Civil Engineering at the University of Melbourne, in the [Steel and Composite Structures Research Group](https://infrastructure.eng.unimelb.edu.au/scs) led by Prof. Tai Thai, who supervises my PhD. My doctoral research looks at the behaviour and design of steel-concrete structures for molten salt energy storage vessels.
 
 I also work on machine learning for structural engineering. With my co-authors, I have developed models that predict the strength, load-displacement curves and stress fields of steel plate girders, composite columns and laminated plates. These are described on the [projects]({{ '/projects/' | relative_url }}) page.
 

@@ -1,11 +1,11 @@
 ---
 layout: page
 title: Reinforced concrete members
-description: Impact damage of FRC panels and shear strength of RC columns
+description: Impact damage of FRC panels, and strength and sizing of RC columns
 importance: 5
 ---
 
-Data-driven models for two problems: how fibre reinforced concrete (FRC) panels are damaged by impact, and the ultimate shear strength of reinforced concrete columns.
+This work covers how fibre reinforced concrete (FRC) panels are damaged by impact, the ultimate shear strength of reinforced concrete columns, and the optimization of column sections in multi-storey buildings.
 
 ## Publications
 
