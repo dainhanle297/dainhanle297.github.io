@@ -1,0 +1,283 @@
+# Single source for both the /cv/ page and the PDF CV (rendered by RenderCV on deploy).
+cv:
+  name: Dai-Nhan Le
+  headline: PhD Student in Civil Engineering, University of Melbourne
+  location: Melbourne, Australia
+  email: dainhan.le@student.unimelb.edu.au
+  website: https://dainhanle297.github.io
+
+  social_networks:
+    - network: GitHub
+      username: dainhanle297
+    - network: ORCID
+      username: 0009-0004-3657-7941
+    - network: Google Scholar
+      username: l5aHVhQAAAAJ
+
+  sections:
+    Education:
+      - institution: University of Melbourne, Australia
+        area: Civil Engineering
+        studyType: PhD
+        degree: PhD
+        start_date: 2026
+        end_date: present
+        highlights:
+          - "Topic: Behaviour and design of steel-concrete structures for molten salt energy storage vessels"
+
+      - institution: Chulalongkorn University, Thailand
+        area: Structural Engineering
+        studyType: MEng
+        degree: MEng
+        start_date: 2024
+        end_date: 2026
+        highlights:
+          - "GPA: 3.75/4.00"
+          - "Thesis: Advanced Deep Learning Approaches for Predicting the Structural Response of Unstiffened Steel Plate Girders under Patch Loading"
+          - "Supervisor: Prof. Sawekchai Tangaramvong"
+
+      - institution: Hanoi University of Civil Engineering, Vietnam
+        area: Civil Engineering
+        studyType: BEng
+        degree: BEng
+        start_date: 2018
+        end_date: 2023
+        highlights:
+          - "GPA: 3.34/4.00"
+
+    Honors and Awards:
+      - title: "Melbourne Research Scholarship"
+        authors: ["University of Melbourne, Australia"]
+        awarder: "University of Melbourne, Australia"
+        date: 2026
+      - title: "ASEAN/NON-ASEAN Scholarship for Master's Degree"
+        authors: ["Chulalongkorn University, Thailand"]
+        awarder: "Chulalongkorn University, Thailand"
+        date: 2024
+      - title: "Third Prize, National Student Research Contest"
+        authors: ["Ministry of Education and Training, Vietnam"]
+        awarder: "Ministry of Education and Training, Vietnam"
+        date: 2023
+      - title: "First Prize, Undergraduate Student Research Contest"
+        authors: ["Hanoi University of Civil Engineering, Vietnam"]
+        awarder: "Hanoi University of Civil Engineering, Vietnam"
+        date: 2022
+      - title: "Scholarship for Excellent Academic Performance, 2018–2023"
+        authors: ["Hanoi University of Civil Engineering, Vietnam"]
+        awarder: "Hanoi University of Civil Engineering, Vietnam"
+        date: 2018
+
+    Publications:
+      - title: "GRASP: A deep learning framework combining Kolmogorov–Arnold networks and multi-stage stress-field reconstruction for unstiffened plate girders under patch loading"
+        authors:
+          - "**Dai-Nhan Le**"
+          - "Quang-Viet Vu"
+          - "Thai-Hoan Pham"
+          - "Sritawat Kitipornchai"
+          - "Sawekchai Tangaramvong"
+        doi: 10.1016/j.istruc.2026.113787
+        url: https://doi.org/10.1016/j.istruc.2026.113787
+        journal: "Structures, vol. 95, 113787"
+        publisher: "Structures, vol. 95, 113787"
+        date: "2027-01"
+      - title: "LamiNetDef: A novel physics-informed U-Net++ framework for predicting deflection shapes of laminated composite plates"
+        authors:
+          - "Quang-Viet Vu"
+          - "**Dai-Nhan Le**"
+          - "Nguyen Pham Dinh"
+          - "George Papazafeiropoulos"
+          - "Sawekchai Tangaramvong"
+        doi: 10.1016/j.tws.2026.115041
+        url: https://doi.org/10.1016/j.tws.2026.115041
+        journal: "Thin-Walled Structures, vol. 228, 115041"
+        publisher: "Thin-Walled Structures, vol. 228, 115041"
+        date: "2026-09"
+      - title: "Physics-guided generative AI for stress and deformation prediction of laminated composite plates on nonlinear Winkler-Pasternak foundations"
+        authors:
+          - "Nguyen Pham Dinh"
+          - "**Dai-Nhan Le**"
+          - "Quang-Viet Vu"
+          - "George Papazafeiropoulos"
+          - "Thai-Hoan Pham"
+        doi: 10.1016/j.compstruct.2026.120769
+        url: https://doi.org/10.1016/j.compstruct.2026.120769
+        journal: "Composite Structures, vol. 395, 120769"
+        publisher: "Composite Structures, vol. 395, 120769"
+        date: "2026-09"
+      - title: "Applications of Physics-Informed Neural Networks for Static Analysis of Plates"
+        authors:
+          - "Nguyen Pham Dinh"
+          - "George Papazafeiropoulos"
+          - "**Dai-Nhan Le**"
+          - "Quang-Viet Vu"
+        doi: 10.1007/978-3-032-28520-1_2
+        url: https://doi.org/10.1007/978-3-032-28520-1_2
+        journal: "Proceedings of the International Conferences on Digital Technology Driven Engineering 2025, Lecture Notes in Civil Engineering, pp. 9–16"
+        publisher: "Proceedings of the International Conferences on Digital Technology Driven Engineering 2025, Lecture Notes in Civil Engineering, pp. 9–16"
+        date: "2026-08"
+      - title: "A comprehensive framework for designing lightweight FRC panels under impact using machine learning and multiobjective optimization"
+        authors:
+          - "Thai-Hoan Pham"
+          - "**Dai-Nhan Le**"
+          - "Thanh-Tung Pham"
+          - "Ngoc-Phuong Nguyen"
+          - "Duc-Kien Thai"
+        doi: 10.12989/sem.2026.98.1.117
+        url: https://doi.org/10.12989/sem.2026.98.1.117
+        journal: "Structural Engineering and Mechanics, vol. 98, no. 1, pp. 117–146"
+        publisher: "Structural Engineering and Mechanics, vol. 98, no. 1, pp. 117–146"
+        date: "2026-04"
+      - title: "Nonlinear optimization-based design of concrete-filled double-skin steel tubular columns under axial compression"
+        authors:
+          - "Quang-Viet Vu"
+          - "**Dai-Nhan Le**"
+          - "Thai-Hoan Pham"
+          - "Wei Gao"
+          - "Sawekchai Tangaramvong"
+        doi: 10.1016/j.istruc.2025.110986
+        url: https://doi.org/10.1016/j.istruc.2025.110986
+        journal: "Structures, vol. 84, 110986"
+        publisher: "Structures, vol. 84, 110986"
+        date: "2026-02"
+      - title: "Efficient data-driven models for prediction of ultimate shear strength of reinforced concrete columns"
+        authors:
+          - "Thai-Hoan Pham"
+          - "**Dai-Nhan Le**"
+          - "Van-Thanh Pham"
+          - "Zhengyi Kong"
+          - "Quang-Viet Vu"
+        doi: 10.12989/scs.2026.58.1.119
+        url: https://doi.org/10.12989/scs.2026.58.1.119
+        journal: "Steel and Composite Structures, vol. 58, no. 1, pp. 119–144"
+        publisher: "Steel and Composite Structures, vol. 58, no. 1, pp. 119–144"
+        date: "2026-01"
+      - title: "CurveSPG: An efficient framework for generating structural curves of the unstiffened steel plate girder under patch loading based on modified denoise diffusion model"
+        authors:
+          - "**Dai-Nhan Le**"
+          - "Quang-Viet Vu"
+          - "Thai-Hoan Pham"
+          - "Van-Thu Huynh"
+          - "Sawekchai Tangaramvong"
+        doi: 10.1016/j.tws.2025.113739
+        url: https://doi.org/10.1016/j.tws.2025.113739
+        journal: "Thin-Walled Structures, vol. 216, 113739"
+        publisher: "Thin-Walled Structures, vol. 216, 113739"
+        date: "2025-11"
+      - title: "An efficient procedure for prediction of the load-displacement curve of CFDST columns"
+        authors:
+          - "Quang-Viet Vu"
+          - "**Dai-Nhan Le**"
+          - "Tuan-Dung Pham"
+          - "Wei Gao"
+          - "Sawekchai Tangaramvong"
+        doi: 10.1016/j.jcsr.2024.109113
+        url: https://doi.org/10.1016/j.jcsr.2024.109113
+        journal: "Journal of Constructional Steel Research, vol. 224, 109113"
+        publisher: "Journal of Constructional Steel Research, vol. 224, 109113"
+        date: "2025-01"
+      - title: "An efficient deep learning approach for predicting the ultimate load and maximum lateral web deformation of unstiffened steel plate girders under patch loading"
+        authors:
+          - "**Dai-Nhan Le**"
+          - "Quang-Viet Vu"
+          - "Sawekchai Tangaramvong"
+        journal: "Proceedings of the 30th National Convention on Civil Engineering, vol. 30"
+        publisher: "Proceedings of the 30th National Convention on Civil Engineering, vol. 30"
+        date: 2025
+      - title: "An efficient long short-term memory-based model for prediction of the load-displacement curve of concrete-filled double-skin steel tubular columns"
+        authors:
+          - "**Dai-Nhan Le**"
+          - "Thai-Hoan Pham"
+          - "Tuan-Dung Pham"
+          - "Zhengyi Kong"
+          - "George Papazafeiropoulos"
+          - "Quang-Viet Vu"
+        doi: 10.1016/j.conbuildmat.2024.138122
+        url: https://doi.org/10.1016/j.conbuildmat.2024.138122
+        journal: "Construction and Building Materials, vol. 449, 138122"
+        publisher: "Construction and Building Materials, vol. 449, 138122"
+        date: "2024-10"
+      - title: "Hybrid machine learning with optimization algorithm and resampling methods for patch load resistance prediction of unstiffened and stiffened plate girders"
+        authors:
+          - "Zhengyi Kong"
+          - "**Dai-Nhan Le**"
+          - "Thai-Hoan Pham"
+          - "Keerthan Poologanathan"
+          - "George Papazafeiropoulos"
+          - "Quang-Viet Vu"
+        doi: 10.1016/j.eswa.2024.123806
+        url: https://doi.org/10.1016/j.eswa.2024.123806
+        journal: "Expert Systems with Applications, vol. 249, 123806"
+        publisher: "Expert Systems with Applications, vol. 249, 123806"
+        date: "2024-09"
+      - title: "Hybrid machine learning with HHO method for estimating ultimate shear strength of both rectangular and circular RC columns"
+        authors:
+          - "Quang-Viet Vu"
+          - "Van-Thanh Pham"
+          - "**Dai-Nhan Le**"
+          - "Zhengyi Kong"
+          - "George Papazafeiropoulos"
+          - "Viet-Ngoc Pham"
+        doi: 10.12989/scs.2024.52.2.145
+        url: https://doi.org/10.12989/scs.2024.52.2.145
+        journal: "Steel and Composite Structures, vol. 52, no. 2, pp. 145–163"
+        publisher: "Steel and Composite Structures, vol. 52, no. 2, pp. 145–163"
+        date: "2024-07"
+      - title: "Hybrid machine learning with moth-flame optimization methods for strength prediction of CFDST columns under compression"
+        authors:
+          - "Quang-Viet Vu"
+          - "**Dai-Nhan Le**"
+          - "Thai-Hoan Pham"
+          - "Wei Gao"
+          - "Sawekchai Tangaramvong"
+        doi: 10.12989/scs.2024.51.6.679
+        url: https://doi.org/10.12989/scs.2024.51.6.679
+        journal: "Steel and Composite Structures, vol. 51, no. 6, pp. 679–695"
+        publisher: "Steel and Composite Structures, vol. 51, no. 6, pp. 679–695"
+        date: "2024-06"
+      - title: "Hybrid machine learning with Bayesian optimization methods for prediction of patch load resistance of unstiffened plate girders"
+        authors:
+          - "**Dai-Nhan Le**"
+          - "Thai-Hoan Pham"
+          - "George Papazafeiropoulos"
+          - "Zhengyi Kong"
+          - "Viet-Linh Tran"
+          - "Quang-Viet Vu"
+        doi: 10.1016/j.probengmech.2024.103624
+        url: https://doi.org/10.1016/j.probengmech.2024.103624
+        journal: "Probabilistic Engineering Mechanics, vol. 76, 103624"
+        publisher: "Probabilistic Engineering Mechanics, vol. 76, 103624"
+        date: "2024-04"
+      - title: "A hybrid model for classifying the impact damage modes of fiber reinforced concrete panels based on XGBoost and Horse Herd Optimization algorithm"
+        authors:
+          - "Duc-Kien Thai"
+          - "**Dai-Nhan Le**"
+          - "Quoc Hoan Doan"
+          - "Thai-Hoan Pham"
+          - "Dang-Nguyen Nguyen"
+        doi: 10.1016/j.istruc.2024.105872
+        url: https://doi.org/10.1016/j.istruc.2024.105872
+        journal: "Structures, vol. 60, 105872"
+        publisher: "Structures, vol. 60, 105872"
+        date: "2024-02"
+      - title: "Classification models for impact damage of fiber reinforced concrete panels using Tree-based learning algorithms"
+        authors:
+          - "Duc-Kien Thai"
+          - "**Dai-Nhan Le**"
+          - "Quoc Hoan Doan"
+          - "Thai-Hoan Pham"
+          - "Dang-Nguyen Nguyen"
+        doi: 10.1016/j.istruc.2023.04.062
+        url: https://doi.org/10.1016/j.istruc.2023.04.062
+        journal: "Structures, vol. 53, pp. 119–131"
+        publisher: "Structures, vol. 53, pp. 119–131"
+        date: "2023-07"
+
+    Technical Skills:
+      - label: Programming
+        details: Python, MATLAB, VBA, LaTeX
+      - label: Structural analysis
+        details: Abaqus, ETABS, Robot Structural Analysis, ADAPT-Builder
+      - label: Drawing and BIM
+        details: Revit, Tekla
+      - label: Languages
+        details: Vietnamese (native), English (IELTS 7.0)

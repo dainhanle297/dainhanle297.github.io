@@ -1,0 +1,40 @@
+"TWS":
+  url: https://www.sciencedirect.com/journal/thin-walled-structures
+  color: "#0b5394"
+
+"CBM":
+  url: https://www.sciencedirect.com/journal/construction-and-building-materials
+  color: "#8a5a00"
+
+"PEM":
+  url: https://www.sciencedirect.com/journal/probabilistic-engineering-mechanics
+  color: "#5b3f8c"
+
+"JCSR":
+  url: https://www.sciencedirect.com/journal/journal-of-constructional-steel-research
+  color: "#1f6f5c"
+
+"ESWA":
+  url: https://www.sciencedirect.com/journal/expert-systems-with-applications
+  color: "#a03a2e"
+
+"Structures":
+  url: https://www.sciencedirect.com/journal/structures
+  color: "#2f6690"
+
+"SCS":
+  url: https://www.techno-press.org/
+  color: "#4a6b1f"
+
+"SEM":
+  url: https://www.techno-press.org/
+  color: "#6b4226"
+
+"CompStruct":
+  url: https://www.sciencedirect.com/journal/composite-structures
+  color: "#7a2e5d"
+
+"LNCE":
+  url: https://link.springer.com/bookseries/15087
+  color: "#555555"
+

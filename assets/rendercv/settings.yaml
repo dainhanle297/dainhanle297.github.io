@@ -1,0 +1,13 @@
+# Paths are relative to _data/cv.yml
+settings:
+  render_command:
+    design: ../assets/rendercv/design.yaml
+    locale: ../assets/rendercv/locale.yaml
+    typst_path: ../assets/rendercv/rendercv_output/cv.typ
+    pdf_path: ../assets/pdf/Dai-Nhan_Le_CV.pdf
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_typst: false # needed to produce the PDF
+    dont_generate_pdf: false
+    dont_generate_png: true
+  bold_keywords: []

@@ -1,52 +1,36 @@
-# [Hugo Academic CV Theme](https://github.com/HugoBlox/theme-academic-cv)
+# dainhanle297.github.io
 
-[![Screenshot](.github/preview.webp)](https://hugoblox.com/templates/)
+Personal website and blog, built with [al-folio](https://github.com/alshedivat/al-folio) (MIT licence). Every push to `main` rebuilds and publishes the site.
 
-The Hugo **Academic CV Template** empowers you to easily create your job-winning online resumé, showcase your academic publications, and create online courses or knowledge bases to grow your audience.
+## Sửa nội dung
 
-[![Get Started](https://img.shields.io/badge/-Get%20started-ff4655?style=for-the-badge)](https://hugoblox.com/templates/)
-[![Discord](https://img.shields.io/discord/722225264733716590?style=for-the-badge)](https://discord.com/channels/722225264733716590/742892432458252370/742895548159492138)  
-[![Twitter Follow](https://img.shields.io/twitter/follow/GetResearchDev?label=Follow%20on%20Twitter)](https://twitter.com/GetResearchDev)
+| Muốn sửa | Sửa file |
+| --- | --- |
+| Phần giới thiệu ở trang chủ | `_pages/about.md` |
+| Ảnh chân dung | `assets/img/prof_pic.jpg` |
+| Bài báo | `_bibliography/papers.bib` |
+| CV (cả trang web lẫn file PDF) | `_data/cv.yml` |
+| Hướng nghiên cứu | các file trong `_projects/` |
+| Email, Scholar, ORCID, LinkedIn | `_data/socials.yml` |
+| Tên web, tính năng bật/tắt | `_config.yml` |
 
-️**Trusted by 250,000+ researchers, educators, and students.** Highly customizable via the integrated **no-code, Hugo Blox Builder**, making every site truly personalized ⭐⭐⭐⭐⭐
+## Viết blog
 
-Easily write technical content with plain text Markdown, LaTeX math, diagrams, RMarkdown, or Jupyter, and import publications from BibTeX.
+1. Chép `_drafts/post-template.md` thành `_posts/2027-01-15-ten-bai.md` (đúng dạng ngày-tên).
+2. Viết nội dung rồi push lên `main`.
+3. Khi đã có bài đầu tiên, đổi `latest_posts: enabled` thành `true` trong `_pages/about.md` để bài hiện ở trang chủ.
 
-[Check out the latest demo](https://academic-demo.netlify.app/) of what you'll get in less than 10 minutes, or [get inspired by our academics and research groups](https://hugoblox.com/creators/).
+## Thêm bài báo
 
-The integrated [**Hugo Blox Builder**](https://hugoblox.com) and CMS makes it easy to create a beautiful website for free. Edit your site in the CMS (or your favorite editor), generate it with [Hugo](https://github.com/gohugoio/hugo), and deploy with GitHub or Netlify. Customize anything on your site with widgets, light/dark themes, and language packs.
+Thêm một mục vào `_bibliography/papers.bib` theo mẫu các mục có sẵn. `selected = {true}` đưa bài lên trang chủ. `topic` xếp bài vào trang dự án: `girders`, `cfdst`, `plates` hoặc `concrete`. Nhớ thêm bài vào `_data/cv.yml` để CV cũng được cập nhật.
 
-- 👉 [**Get Started**](https://hugoblox.com/templates/)
-- 📚 [View the **documentation**](https://docs.hugoblox.com/)
-- 💬 [Chat with the **Hugo Blox Builder community**](https://discord.gg/z8wNYzb) or [**Hugo community**](https://discourse.gohugo.io)
-- 🐦 Twitter: [@GetResearchDev](https://twitter.com/GetResearchDev) [@GeorgeCushen](https://twitter.com/GeorgeCushen) [#MadeWithHugoBlox](https://twitter.com/search?q=%23MadeWithHugoBlox&src=typed_query)
-- ⬇️ **Automatically import your publications from BibTeX** with the [Hugo Academic CLI](https://github.com/GetRD/academic-file-converter)
-- 💡 [Suggest an improvement](https://github.com/HugoBlox/hugo-blox-builder/issues)
-- ⬆️ **Updating?** View the [Update Guide](https://docs.hugoblox.com/reference/update/) and [Release Notes](https://github.com/HugoBlox/hugo-blox-builder/releases)
+## Chạy thử trên máy
 
-## We ask you, humbly, to support this open source movement
+Cần Ruby 3.3, Python và ImageMagick.
 
-Today we ask you to defend the open source independence of the Hugo Blox Builder and themes 🐧
+```
+bundle install
+bundle exec jekyll serve
+```
 
-We're an open source movement that depends on your support to stay online and thriving, but 99.9% of our creators don't give; they simply look the other way.
-
-### [❤️ Click here to become a Sponsor, unlocking awesome perks such as _exclusive academic templates and blocks_](https://hugoblox.com/sponsor/)
-
-<!--
-<p align="center"><a href="https://hugoblox.com/templates/" target="_blank" rel="noopener"><img src="https://hugoblox.com/uploads/readmes/academic_logo_200px.png" alt="Hugo Academic Theme for Hugo Blox Builder"></a></p>
--->
-
-## Demo image credits
-
-- [Unsplash](https://unsplash.com)
-
-## Latest news
-
-<!--START_SECTION:news-->
-
-- [Easily make an academic CV website to get more cites and grow your audience 🚀](https://hugoblox.com/blog/easily-make-academic-website/)
-- [What&#39;s new in v5.2?](https://hugoblox.com/blog/whats-new-in-v5.2/)
-- [What&#39;s new in v5.1?](https://hugoblox.com/blog/whats-new-in-v5.1/)
-- [Version 5.0 (February 2021)](https://hugoblox.com/blog/version-5.0-february-2021/)
-- [Version 5.0 Beta 3 (February 2021)](https://hugoblox.com/blog/version-5.0-beta-3-february-2021/)
-<!--END_SECTION:news-->
+Sau đó mở http://localhost:4000. Thêm `--drafts` để xem cả bài nháp.
