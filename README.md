@@ -7,7 +7,7 @@ Personal website and blog, built with [al-folio](https://github.com/alshedivat/a
 | Muốn sửa | Sửa file |
 | --- | --- |
 | Phần giới thiệu ở trang chủ | `_pages/about.md` |
-| Ảnh chân dung | `assets/img/prof_pic.jpg` |
+| Ảnh chân dung | `assets/img/avatar.jpg` (ảnh cũ: `assets/img/prof_pic.jpg`; chọn ảnh ở dòng `image:` trong `_pages/about.md`) |
 | Bài báo | `_bibliography/papers.bib` |
 | CV (cả trang web lẫn file PDF) | `_data/cv.yml` |
 | Hướng nghiên cứu | các file trong `_projects/` |
