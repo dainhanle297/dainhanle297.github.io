@@ -6,7 +6,7 @@ subtitle: PhD Student in Civil Engineering, <a href="https://www.unimelb.edu.au/
 
 profile:
   align: right
-  image: avatar.jpg
+  image: profile.jpg
   image_circular: false
   more_info: >
     <p>Steel and Composite Structures Research Group</p>
